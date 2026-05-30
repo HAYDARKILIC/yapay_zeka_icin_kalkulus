@@ -1,4 +1,4 @@
-# yapay_zeka_icin_kalkulus
+# YAPAY ZEKA İÇİN KALKÜLÜS
 
 **Modern makine öğrenmesinin üzerine kurulduğu kalkülüs — sıfırdan, saf NumPy ile inşa edildi ve sonra ona bağlı olan modele bağlandı.**
 
